@@ -1,6 +1,22 @@
+
+/* sm 300px -  576px */
+@media screen and (min-width:300px) and (max-width:400px) {
+  .white-square::after{
+     opacity: 0;
+  }
+
+}
 /* sm 576px -  768px */
 @media screen and (min-width:576px) {
-   
+  .white-square::after{
+     width: 100px;
+    height: 100px;
+    top: 200px;
+    right: 30px;
+         opacity: 1;
+
+  }
+
 }
 
 /* md  768px - 992px */
@@ -11,8 +27,33 @@
 
 /* lg 992px - 1200px */
 @media screen and (min-width:992px) {
-      
-   
+      .navbar .nav-btn{
+    display: none;
+}
+    .flex-parent-hero{
+    flex-direction: row;
+ }
+ .hero-content{
+width: 45%;
+}
+.img-hero{
+    width: 48%;
+    margin-top: 0;
+}
+.img-hero::before{
+    opacity: 1;
+}
+.hero-content .paragragh{
+    font-size: 26px;
+line-height: 32px;
+}
+.white-square::after{
+    opacity: 0;
+}
+.buttons-hero button{
+        font-size: 20px;
+    line-height: 28px;
+}
 }
 
 /* xl 1200px - 1400px */
@@ -27,12 +68,40 @@ display: flex;
 .humburgar-menue{
     display: none;
 }
- 
+
+ .flex-parent-hero{
+    flex-direction: row;
+ }
+ .hero-content{
+width: 45%;
+}
+.img-hero{
+    width: 48%;
+    margin-top: 0;
+}
+.img-hero::before{
+    opacity: 1;
+}
+.hero-content h1{
+    font-size: 72px;
+    line-height: 90px;
+}
+.hero-content .paragragh{
+    font-size: 26px;
+line-height: 32px;
+}
+.white-square::after{
+    opacity: 0;
+}
+.buttons-hero button{
+        font-size: 20px;
+    line-height: 28px;
+}
 }
 
 /* xxl 1400px - ... */
 @media screen and (min-width:1400px) {
-      .navbar .nav-btn{
+.navbar .nav-btn{
     display: block;
 }
 .nav-links ul{
@@ -42,5 +111,33 @@ display: flex;
 .humburgar-menue{
     display: none;
 }
- 
+
+ .flex-parent-hero{
+    flex-direction: row;
+ }
+ .hero-content{
+width: 45%;
+}
+.img-hero{
+    width: 48%;
+    margin-top: 0;
+}
+.img-hero::before{
+    opacity: 1;
+}
+.hero-content h1{
+    font-size: 72px;
+    line-height: 90px;
+}
+.hero-content .paragragh{
+    font-size: 26px;
+line-height: 32px;
+}
+.white-square::after{
+    opacity: 0;
+}
+.buttons-hero button{
+        font-size: 20px;
+    line-height: 28px;
+}
 }
