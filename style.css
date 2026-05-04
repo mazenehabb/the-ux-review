@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Google Sans Flex", sans-serif;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+
+/* Nav Bar */
+.navbar{
+    border: 2px solid black;
+    border-radius: 15px;
+    position: absolute;
+    top: 15px;
+    left: 0;
+    right: 0;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    z-index: 10000;
+}
+/* .navbar::before{
+    content: "";
+    width: 130px;
+    height: 120px;
+    background-color: #E5D877;
+    position: absolute;
+    top: 50px;
+    left: 75px;
+    z-index:101;
+    transform: rotate(20deg);
+    z-index: -1200;
+} */
+.white-square{
+    position: relative;
+}
+.white-square::before{
+    content: "";
+    width: 130px;
+    height: 120px;
+    background-color: #E5D877;
+    position: absolute;
+    top: 50px;
+    left: 60px;
+    z-index:101;
+    transform: rotate(15deg);
+}
+.navbar-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.navbar .black{
+    color: black;
+    font-size: 30px;
+    line-height: 36px;
+    font-weight: 800;
+}
+.navbar .orange{
+    color: #FF6900;
+    font-size: 30px;
+    line-height: 36px;
+    font-weight: 800;
+}
+/* .nav-links ul{
+list-style: none;
+display: flex;
+} */
+.nav-links ul{
+    display: none;
+}
+.nav-links ul li{
+padding-inline: 20px;
+font-size: 14px;
+line-height: 20px;
+font-weight: 600;
+text-transform: uppercase;
+}
+
+.navbar .nav-btn button{
+    background-color: #FFD15B;
+    padding: 7px 10px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 700;
+    border-radius: 30px;
+    text-transform: uppercase;
+}
+.navbar .nav-btn{
+    display: none;
+}
+.humburgar-menue {
+  width: 50px;
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px; 
+  border: 2px solid black;
+  border-radius: 3px; 
+  box-sizing: border-box;
+  box-shadow: 4px 4px;
+  transition: transform 0.3s ease;
+}
+
+.humburgar-menue span {
+  display: block;
+  height: 3px; 
+  width: 70%;
+  margin: auto;
+  background-color: black;
+  border-radius: 3px;
+  
+}
+
+
+.humburgar-menue:hover {
+  transform: translateY(-3px);
+}
+/* End Navbar */
+
+/* Start hero section */
+.hero{
+    height: 100vh;
+    background-color: #FFF085;
+}
+/* End hero section */
