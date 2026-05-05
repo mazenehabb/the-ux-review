@@ -321,3 +321,336 @@ transform: translateY(6px);}
 }
 
 /* End hero section */
+
+
+/* Start Articales Section */
+.articles{
+    padding-block: 50px;
+    background-color: #F5F5F5;   
+}
+.articles-flex-parent{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.left-side{
+    
+    width: 100%;
+    
+}
+
+.left-side .title{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+}
+.left-side .title p{
+    font-size: 48px;
+    line-height: 48px;
+    font-weight: 900;
+    color: #000;
+}
+.left-side .title .fresh{
+     font-size: 16px;
+    line-height: 24px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    background-color: #000000;
+    padding: 12px;
+    box-shadow: 3px 3px #000;
+    /* display: inline-block; */
+    transform: rotate(5deg);
+    display: none;
+}
+.left-side .card{
+    display: flex;
+    flex-flow: column wrap;
+    padding: 32px;
+    border: #000 solid 4px;
+    box-shadow: 4px 4px;
+    transition: transform 0.6s ease , box-shadow 0.3s ease;
+    margin-bottom: 30px;
+    width: 100%;
+   
+}
+.left-side .card:hover{
+   transform: translate(-1px , -1px);
+   box-shadow: 5px 5px;
+}
+.left-side .card .img-countainer{
+    /* width: 25%; */
+    width: 100%;
+   position: relative;
+}
+.left-side .card:nth-child(2) .img-countainer::after{
+    content: "NEW";
+    position: absolute;
+    top: -7px;
+    right: 0;
+    padding: 4px 8px;
+    border: 1.6px solid #000;
+    background-color: #FB2C36;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    transform: rotate(20deg);
+ }
+ .left-side .card:nth-child(3) .img-countainer::after{
+    content: "HOT";
+    position: absolute;
+    top: -7px;
+    right: 0;
+    padding: 4px 8px;
+    border: 1.6px solid #000;
+    background-color: #2B7FFF;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    transform: rotate(-30deg);
+ }
+ .left-side .card:nth-child(4) .img-countainer::after{
+    content: "VIRAL";
+      position: absolute;
+    top: -7px;
+    right: -4px;
+    padding: 4px 8px;
+    border: 1.6px solid #000;
+    background-color: #AD46FF;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    transform: rotate(40deg);
+ }
+ .left-side .card .main-img-card{
+    width: 100%;
+     border: #000 solid 2px;
+ }
+ 
+.left-side .detalis{
+    /* width: 75%; */
+    width: 100%;
+    /* padding-left: 20px; */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.left-side .detalis .header-for-card{
+    font-size: 21px;
+    line-height: 28px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.left-side .card:hover .detalis .header-for-card.red{
+    color: #E7000B;
+}
+.left-side .card:hover .detalis .header-for-card.blue{
+    color: #155DFC;
+}
+.left-side .card:hover .detalis .header-for-card.pruple{
+    color: #9810FA;
+}
+.left-side .detalis .paragragh-for-card{
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 400;
+}
+.left-side .detalis .tech ,
+.left-side .detalis .design ,
+.left-side .detalis .calture 
+{
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+    background-color: #FFDF20;
+    padding: 4px 12px;
+    display: inline-block;
+    border: #000 solid 2px;
+    box-shadow: 3px 3px #000;
+    transform: rotate(5deg);
+}
+.left-side .detalis .design{
+    background-color: #7BF1A8;
+}
+.left-side .detalis .calture{
+    background-color: #FDA5D5;
+}
+.left-side .detalis .count-for-detalis{
+display: flex;
+flex-direction: column;
+/* justify-content: space-between; */
+font-size: 14px;
+line-height: 20px;
+font-weight: 600;
+}
+.left-side .detalis .count-for-detalis img{
+    width: 20px;
+}
+.left-side .detalis .count-for-detalis .person-name,
+.left-side .detalis .count-for-detalis .other-info .date,
+.left-side .detalis .count-for-detalis .other-info .clock,
+.left-side .detalis .count-for-detalis .other-info .like{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.left-side .detalis .count-for-detalis .person-info{
+    width: 40%;
+}
+.left-side .detalis .count-for-detalis .other-info{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    width: 60%;
+    /* background-color: red; */
+}
+.left-side .detalis .count-for-detalis .other-info .like{
+    color: #E7000B;
+}
+.left-side .btn-artical{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.left-side .btn-artical button{
+    background-color: #000;
+    color: #ffffff;
+    gap: 5px;
+    /* font-size: 20px; */
+    font-size: 18px;
+    /* line-height: 28px; */
+    line-height: 25px;
+    font-weight: 700;
+    padding: 15px 25px;
+    box-shadow: 6px 6px #000;
+    border: 4px solid #000;
+    transition: transform 0.3s ease , box-shadow 1s ease;
+    margin-bottom: 20px;
+}
+.left-side .btn-artical button:hover{
+    transform: translateY(3px);
+   box-shadow: 0px 0px #000;
+}
+.left-side .btn-artical button.start{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* Right side */
+.right-side{
+    /* width: 35%; */
+    width: 100%;
+    /* background-color: #E5D877; */
+    position: sticky;
+    right: 0;
+    top: 50px; 
+    height: fit-content;
+}
+.right-side .tranding-card ,.right-side .category-card{
+    border: #000 solid 5px;
+    padding: 32px;
+    box-shadow: 3px 3px;
+    margin-bottom: 30px;
+}
+.right-side .tranding-card .header-card ,.right-side .category-card h3{
+    font-size: 30px;
+    line-height: 36px;
+    font-weight: 900;
+    margin-bottom: 24px;
+}
+.right-side .tranding-card .flex-to-number{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+.right-side .tranding-card .number-card{
+    font-size: 36px;
+    line-height: 40px;
+    font-weight: 900;
+}
+.right-side .tranding-card .number-card.red{
+    color: oklch(0.637 0.237 25.331);
+}
+.right-side .tranding-card .number-card.blue{
+    color: #2B7FFF;
+}
+.right-side .tranding-card .number-card.purple{
+    color: oklch(0.627 0.265 303.9);
+}
+.right-side .tranding-card .pargragh-card{
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 700;
+    transition: 0.2s color ease;
+}
+.right-side .tranding-card .pargragh-card.red:hover{
+   color: oklch(0.637 0.237 25.331);
+}
+.right-side .tranding-card .pargragh-card.blue:hover{
+   color: #2B7FFF;
+}
+.right-side .tranding-card .pargragh-card.purpl:hover{
+   color: oklch(0.627 0.265 303.9);
+}
+.right-side .category-card{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.right-side .category-card button{
+    text-align: start;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 2px solid #000;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 700;
+}
+.right-side .category-card button:first-of-type{
+    background-color: #FEF9C2;
+    transition: 0.2 transform ease , 0.2  background-color ease;
+}
+.right-side .category-card button:first-of-type:hover{
+    background-color: #FFDF20;
+    box-shadow: 3px 3px #000;
+    transform: translate(-3px , -3px);
+}
+.right-side .category-card button:nth-of-type(2){
+    background-color: #DBFCE7;
+}
+.right-side .category-card button:nth-of-type(2):hover{
+     background-color: #7BF1A8;
+    box-shadow: 3px 3px #000;
+    transform: translate(-3px , -3px);
+}
+.right-side .category-card button:nth-of-type(3){
+    background-color: #FCE7F3;
+}
+.right-side .category-card button:nth-of-type(3):hover{
+     background-color: #FDA5D5;
+    box-shadow: 3px 3px #000;
+    transform: translate(-3px , -3px);
+}
+.right-side .category-card button:nth-of-type(4){
+    background-color: #DBEAFE;
+}
+.right-side .category-card button:nth-of-type(4):hover{
+     background-color: #8EC5FF;
+    box-shadow: 3px 3px #000;
+    transform: translate(-3px , -3px);
+}
+.right-side .category-card button:last-of-type{
+    background-color: #F3E8FF;
+}
+.right-side .category-card button:last-of-type:hover{
+     background-color: #DAB2FF;
+    box-shadow: 3px 3px #000;
+    transform: translate(-3px , -3px);
+}
+/* End Articales Section */

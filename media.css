@@ -4,6 +4,10 @@
   .white-square::after{
      opacity: 0;
   }
+  .left-side .card .img-countainer{
+        width: 25%;
+        width: 150px;
+}
 
 }
 /* sm 576px -  768px */
@@ -16,13 +20,19 @@
          opacity: 1;
 
   }
-
+.left-side .card .img-countainer{
+        width: 25%;
+        width: 150px;
+}
 }
 
 /* md  768px - 992px */
 @media screen and (min-width:768px) {
 
- 
+ .left-side .card .img-countainer{
+        width: 25%;
+        width: 150px;
+}
 }
 
 /* lg 992px - 1200px */
@@ -53,6 +63,54 @@ line-height: 32px;
 .buttons-hero button{
         font-size: 20px;
     line-height: 28px;
+}
+/* Artical section */
+.articles-flex-parent{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+}
+.left-side{
+    width: 65%;
+}
+.right-side{
+    width: 35%;
+}
+.left-side{
+    
+    padding-inline: 40px;
+    
+}
+/* .left-side .title .fresh{
+    display: inline-block;
+} */
+ .left-side .card{
+    flex-flow: row wrap;
+}
+.left-side .card .img-countainer{
+        /* width: 25%; */
+        width: 150px;
+}
+.left-side .detalis{
+    width: 75%;
+}
+.left-side .detalis .header-for-card{
+    font-size: 24px;
+    line-height: 32px;
+}
+.left-side .detalis .paragragh-for-card{
+    font-size: 18px;
+    line-height: 29px;
+    font-weight: 400;
+}
+.left-side .detalis .count-for-detalis{
+flex-direction: column;
+}
+.left-side .detalis .count-for-detalis .other-info{
+    flex-direction: column;
+    
 }
 }
 
@@ -97,6 +155,59 @@ line-height: 32px;
         font-size: 20px;
     line-height: 28px;
 }
+
+
+
+/* Artical section */
+.articles-flex-parent{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+}
+.left-side{
+    width: 65%;
+}
+.right-side{
+    width: 35%;
+}
+.left-side{
+    
+    padding-inline: 40px;
+    
+}
+.left-side .title .fresh{
+    display: inline-block;
+}
+.left-side .card{
+    flex-flow: row wrap;
+}
+.left-side .card .img-countainer{
+        width: 25%;
+        width: 150px;
+}
+.left-side .detalis{
+    width: 75%;
+}
+.left-side .detalis .header-for-card{
+    font-size: 24px;
+    line-height: 32px;
+}
+.left-side .detalis .paragragh-for-card{
+    font-size: 18px;
+    line-height: 29px;
+    font-weight: 400;
+}
+.left-side .detalis .count-for-detalis{
+flex-direction: column;
+/* justify-content: space-between; */
+}
+.left-side .detalis .count-for-detalis .other-info{
+    flex-direction: column;
+    /* justify-content: space-between; */
+    
+}
 }
 
 /* xxl 1400px - ... */
@@ -139,5 +250,61 @@ line-height: 32px;
 .buttons-hero button{
         font-size: 20px;
     line-height: 28px;
+}
+
+
+
+/* Artical section */
+.articles-flex-parent{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+}
+.left-side{
+    width: 65%;
+}
+.right-side{
+    width: 35%;
+}
+
+.left-side{
+    
+    padding-inline: 40px;
+    
+}
+.left-side .title .fresh{
+    display: inline-block;
+}
+
+.left-side .card{
+    flex-flow: row wrap;
+}
+.left-side .card .img-countainer{
+        width: 25%;
+        width: 150px;
+}
+.left-side .detalis{
+    width: 75%;
+    padding-left: 20px;
+}
+.left-side .detalis .header-for-card{
+    font-size: 24px;
+    line-height: 32px;
+}
+.left-side .detalis .paragragh-for-card{
+    font-size: 18px;
+    line-height: 29px;
+    font-weight: 400;
+}
+.left-side .detalis .count-for-detalis{
+flex-direction: row;
+justify-content: space-between;
+}
+.left-side .detalis .count-for-detalis .other-info{
+    flex-direction: row;
+    justify-content: space-between;
+    
 }
 }
