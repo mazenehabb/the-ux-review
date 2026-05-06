@@ -994,3 +994,155 @@ gap: 20px;
 /* End Child Right Side */
 
 /* End Community Section */
+
+.footer{
+    padding-block: 70px;
+    background-color: #000000;
+    border-top: 3px solid #000000;
+    color: #ffffff;
+}
+.flex-parent{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 50px;
+    /* justify-content: space-between;
+    flex-wrap: wrap; */
+}
+.footer .flex-parent .review{
+    width: 35%;
+    width: 100%;
+    /* background-color: red; */
+}
+.footer .flex-parent .review .header{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.footer .flex-parent .review .header .img-container{
+    padding: 10px;
+    background-color: #fff;
+}
+.footer .flex-parent .review .header img{
+    width: 50px;
+}
+.footer .flex-parent .review .header h3{
+    padding: 0;
+    margin: 0;
+   font-size: 30px;
+   line-height: 36px;
+   font-weight: 900;
+}
+.footer .flex-parent .review p{
+   font-size: 18px;
+   line-height: 29px;
+   font-weight: 400;
+}
+.footer .flex-parent .sub-parent{
+    display: flex;
+    flex-direction: column;
+    /* width: 65%; */
+    width: 100%;
+    margin-top: 20px;
+}
+.footer .flex-parent .category{
+    width: 40%;
+    width: 100%;
+    /* padding-left: 40px; */
+    padding-top: 15px;
+}
+.footer .flex-parent .category h4{
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 900;
+    padding-bottom: 20px;
+}
+.footer .flex-parent .category ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.footer .flex-parent .category ul li a{
+font-size: 18px;
+line-height: 28px;
+font-weight: 600;
+color: #fff;
+}
+.footer .flex-parent .newsletter{
+    width: 60%;
+    width: 100%;
+    padding-top: 15px;
+}
+.footer .flex-parent .newsletter h4{
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 900;
+    padding-bottom: 20px;
+}
+.footer .flex-parent .newsletter p{
+    font-size: 18px;
+    line-height: 29px;
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+.footer .flex-parent .newsletter input{
+    padding: 15px;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 600;
+    width: 100%;
+    border: 2px solid #fff;
+    background-color: #000;
+    margin-bottom: 20px;
+}
+.footer .flex-parent .newsletter button{
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 700;
+    width: 100%;
+    padding: 20px;
+    background-color: #FDC700;
+    transition: transform 0.3s ease;
+}
+.footer .flex-parent .newsletter button:hover{
+   transform: translate(3px ,3px);
+}
+.footer a{
+    transition: color 0.2s ease;
+}
+.footer a:hover{
+    color: #FFDF20 !important;
+}
+.footer .licenes{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    gap: 20px;
+    padding-top: 30px;
+    margin-block: 20px;
+    border-top: 5px #fff solid;
+
+}
+.footer .licenes p{
+    /* width: 60%; */
+    width: 100%;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 600;
+    text-align: center;
+}
+.footer .licenes .links{
+    /* width: 40%; */
+    width: 100%;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 30px;
+    justify-content: center;
+}
+.footer .licenes .links a{
+        color: #fff;
+
+}
